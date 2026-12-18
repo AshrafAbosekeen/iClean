@@ -1,6 +1,10 @@
 # iClean
 
+![iClean Promotional Banner](assets/iclean-banner.jpg)
+
 **iClean** is a fast, native **Swift 6 + SwiftUI** macOS performance monitor and system optimizer built to keep your Mac running at peak efficiency without background bloat, ads, or subscriptions. Using direct Mach, `libproc`, and `IOKit` APIs, iClean tracks real-time CPU load, memory and swap pressure, SSD capacity, thermal throttling, and battery health—translating raw telemetry into a clear `0–100` Health Score and plain-English recommendations. From the lightweight Menu Bar popover or full Dashboard, you can spot runaway processes, reclaim gigabytes of regenerable app and developer caches, hunt down oversized files, audit startup agents, and uninstall apps along with their leftover files.
+
+**[Download v1.1.0 (.dmg / .pkg)](https://github.com/AshrafAbosekeen/iClean/releases/tag/v1.1.0)**
 
 ## Features
 - **Menu Bar Live Telemetry:** Real-time Health Score, CPU %, Memory & Swap pressure, Disk free space, Thermal & Battery state, and top 3 processes.
